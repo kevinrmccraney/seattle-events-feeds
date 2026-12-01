@@ -1,7 +1,8 @@
 {
   "source": "woodland-park-zoo",
-  "success": true,
-  "generated_at": "2026-11-23T16:48:53.567948-08:00",
-  "event_count": 52,
-  "feed": "feeds/woodland-park-zoo.xml"
+  "success": false,
+  "generated_at": "2026-11-30T19:49:15.492792-08:00",
+  "code": "source_http_error",
+  "message": "404 Client Error: Not Found for url: https://zoo.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+  "exception_type": "HTTPError"
 }
