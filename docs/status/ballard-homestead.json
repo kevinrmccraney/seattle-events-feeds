@@ -1,8 +1,8 @@
 {
   "source": "ballard-homestead",
   "success": false,
-  "generated_at": "2026-12-07T18:57:35.706956-08:00",
-  "code": "inventory_below_expected",
-  "message": "ballard-homestead: inventory below expected minimum (2 < 3); preserving last good feed",
-  "exception_type": "InventoryBelowExpected"
+  "generated_at": "2026-12-15T02:47:25.732716-08:00",
+  "code": "source_parse_error",
+  "message": "ballard-homestead: source returned zero upcoming events",
+  "exception_type": "ValueError"
 }

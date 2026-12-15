@@ -1,8 +1,8 @@
 {
   "source": "woodland-park-zoo",
   "success": false,
-  "generated_at": "2026-12-07T18:57:35.706956-08:00",
+  "generated_at": "2026-12-15T02:47:25.732716-08:00",
   "code": "source_http_error",
-  "message": "404 Client Error: Not Found for url: https://zoo.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-07",
+  "message": "404 Client Error: Not Found for url: https://zoo.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-15",
   "exception_type": "HTTPError"
 }
