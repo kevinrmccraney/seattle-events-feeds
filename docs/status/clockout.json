@@ -1,8 +1,7 @@
 {
   "source": "clockout",
-  "success": false,
-  "generated_at": "2026-12-21T13:39:22.236657-08:00",
-  "code": "source_timeout",
-  "message": "HTTPSConnectionPool(host='clockoutlounge.com', port=443): Read timed out. (read timeout=30)",
-  "exception_type": "ReadTimeout"
+  "success": true,
+  "generated_at": "2026-12-28T15:20:14.425253-08:00",
+  "event_count": 20,
+  "feed": "feeds/clockout.xml"
 }
